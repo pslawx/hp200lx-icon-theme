@@ -1,5 +1,7 @@
 # HP 200LX LCD - 16x16 Pixel Art Icon Theme (Expanded Set - 42 Icons)
 
+![Preview](hp200lx-icons-preview.png)
+
 A retro 16x16 pixel art icon theme for KDE Plasma / Linux desktops inspired by the Hewlett-Packard **HP 200LX** palmtop (1994), structured after `pixelitos-icon-theme` and using the exact 4-tone monochrome STN LCD color palette from **HP 200LX LCD Colors**:
 
 - `#9EA88F` — Reflective STN LCD Background
