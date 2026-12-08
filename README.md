@@ -24,3 +24,7 @@ A retro 16x16 pixel art icon theme for KDE Plasma / Linux desktops inspired by t
 ## Observation
 
 AI-generated icons are currently used in this project. Minor graphical issues will be addressed in future updates, though I do not plan to manually redraw assets from scratch for now, as this project is distributed free of charge and provided "as is". Donations are always welcome.
+
+## Credits
+- Scripts for image upscale: [ItsZariep](https://github.com/ItsZariep/)
+- Project organization based on [Pixelitos Icon Theme, from ItsZariep](https://github.com/ItsZariep/pixelitos-icon-theme/)
